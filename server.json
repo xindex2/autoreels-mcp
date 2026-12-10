@@ -1,6 +1,7 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.xindex2/autoreels",
+  "title": "AutoReels: faceless AI video channels",
   "description": "Create faceless AI video series that post on a schedule to TikTok, YouTube, Instagram and more.",
   "version": "1.0.0",
   "websiteUrl": "https://autoreels.ai/ai-assistants",
