@@ -9,7 +9,7 @@ AutoReels makes faceless short videos with AI (script, voice-over, images, capti
 
 ## Setup
 
-The user makes an API key at https://autoreels.ai/app/profile#ai-assistants. Then either:
+The user makes an API key at https://autoreels.ai/app/mcp. Then either:
 
 - set `AUTOREELS_API_KEY=ar_live_...`, or
 - run `npx autoreels login <key>` once.

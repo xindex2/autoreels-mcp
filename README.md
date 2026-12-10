@@ -46,7 +46,7 @@ You need an AutoReels account: [autoreels.ai](https://autoreels.ai/app/register)
 
 ### Claude Code
 
-Make an API key in AutoReels (**Profile → API & AI assistants**), then:
+Make an API key in AutoReels (**MCP Server** in the menu, [autoreels.ai/app/mcp](https://autoreels.ai/app/mcp)), then:
 
 ```
 claude mcp add --transport http autoreels https://autoreels.ai/mcp --header "Authorization: Bearer YOUR_KEY"
@@ -81,7 +81,7 @@ Agents that load skills can use [SKILL.md](SKILL.md).
 - See your passwords: social accounts are connected in your browser.
 - Delete series or videos.
 
-Disconnect any time in AutoReels → **Profile → API & AI assistants**.
+Disconnect any time in AutoReels → **MCP Server**.
 
 ## Links
 
